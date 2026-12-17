@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""مدیریت مدرسه ساده؛ اجرا با Python و بدون نیاز به نصب کتابخانه خارجی."""
 
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
